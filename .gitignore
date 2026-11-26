@@ -38,4 +38,5 @@ build
 .vscode
 
 docs/_build
+docs/.DS_Store
 demos/output*.txt
