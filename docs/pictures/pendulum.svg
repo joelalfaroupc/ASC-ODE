@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+<rect width="100%" height="100%" fill="white"/>
+<text x="90" y="38" font-family="Arial,sans-serif" font-size="21" fill="#273140">Pendulum phase-plane vector field (l=2, g=9.81)</text>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L7,3.5 L0,7 z" fill="#64748b"/></marker></defs>
+<rect x="90" y="75" width="870" height="465" fill="#fafbfc" stroke="#aeb8c4"/>
+<line x1="90.00" y1="75" x2="90.00" y2="540" stroke="#e1e5e9"/>
+<text x="76.0" y="562" font-family="Arial,sans-serif" font-size="12" fill="#273140">-1π</text>
+<line x1="307.50" y1="75" x2="307.50" y2="540" stroke="#e1e5e9"/>
+<text x="293.5" y="562" font-family="Arial,sans-serif" font-size="12" fill="#273140">-0.5π</text>
+<line x1="525.00" y1="75" x2="525.00" y2="540" stroke="#e1e5e9"/>
+<text x="511.0" y="562" font-family="Arial,sans-serif" font-size="12" fill="#273140">0π</text>
+<line x1="742.50" y1="75" x2="742.50" y2="540" stroke="#e1e5e9"/>
+<text x="728.5" y="562" font-family="Arial,sans-serif" font-size="12" fill="#273140">0.5π</text>
+<line x1="960.00" y1="75" x2="960.00" y2="540" stroke="#e1e5e9"/>
+<text x="946.0" y="562" font-family="Arial,sans-serif" font-size="12" fill="#273140">1π</text>
+<line x1="90" y1="540.00" x2="960" y2="540.00" stroke="#e1e5e9"/>
+<text x="55" y="544.0" font-family="Arial,sans-serif" font-size="12" fill="#273140">-4</text>
+<line x1="90" y1="423.75" x2="960" y2="423.75" stroke="#e1e5e9"/>
+<text x="55" y="427.75" font-family="Arial,sans-serif" font-size="12" fill="#273140">-2</text>
+<line x1="90" y1="307.50" x2="960" y2="307.50" stroke="#e1e5e9"/>
+<text x="55" y="311.5" font-family="Arial,sans-serif" font-size="12" fill="#273140">0</text>
+<line x1="90" y1="191.25" x2="960" y2="191.25" stroke="#e1e5e9"/>
+<text x="55" y="195.25" font-family="Arial,sans-serif" font-size="12" fill="#273140">2</text>
+<line x1="90" y1="75.00" x2="960" y2="75.00" stroke="#e1e5e9"/>
+<text x="55" y="79.0" font-family="Arial,sans-serif" font-size="12" fill="#273140">4</text>
+<line x1="115.59" y1="514.17" x2="104.65" y2="513.00" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="115.59" y1="462.50" x2="104.70" y2="460.95" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="115.59" y1="410.83" x2="104.83" y2="408.54" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="115.59" y1="359.17" x2="105.47" y2="354.86" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="115.59" y1="307.50" x2="115.59" y2="296.50" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="115.59" y1="255.83" x2="125.71" y2="251.53" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="115.59" y1="204.17" x2="126.35" y2="201.88" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="115.59" y1="152.50" x2="126.48" y2="150.95" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="115.59" y1="100.83" x2="126.53" y2="99.67" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="166.76" y1="514.17" x2="156.24" y2="510.96" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="166.76" y1="462.50" x2="156.57" y2="458.36" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="166.76" y1="410.83" x2="157.37" y2="405.11" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="166.76" y1="359.17" x2="159.79" y2="350.66" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="166.76" y1="307.50" x2="166.76" y2="296.50" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="166.76" y1="255.83" x2="173.74" y2="247.33" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="166.76" y1="204.17" x2="176.16" y2="198.44" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="166.76" y1="152.50" x2="176.96" y2="148.36" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="166.76" y1="100.83" x2="177.29" y2="97.63" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="217.94" y1="514.17" x2="207.96" y2="509.55" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="217.94" y1="462.50" x2="208.58" y2="456.73" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="217.94" y1="410.83" x2="209.86" y2="403.37" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="217.94" y1="359.17" x2="212.71" y2="349.49" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="217.94" y1="307.50" x2="217.94" y2="296.50" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="217.94" y1="255.83" x2="223.18" y2="246.16" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="217.94" y1="204.17" x2="226.02" y2="196.70" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="217.94" y1="152.50" x2="227.31" y2="146.73" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="217.94" y1="100.83" x2="227.93" y2="96.22" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="269.12" y1="514.17" x2="259.51" y2="508.81" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="269.12" y1="462.50" x2="260.29" y2="455.94" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="269.12" y1="410.83" x2="261.77" y2="402.65" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="269.12" y1="359.17" x2="264.61" y2="349.13" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="269.12" y1="307.50" x2="269.12" y2="296.50" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="269.12" y1="255.83" x2="273.62" y2="245.80" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="269.12" y1="204.17" x2="276.47" y2="195.98" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="269.12" y1="152.50" x2="277.95" y2="145.94" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="269.12" y1="100.83" x2="278.73" y2="95.48" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="320.29" y1="514.17" x2="310.76" y2="508.67" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="320.29" y1="462.50" x2="311.57" y2="455.80" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="320.29" y1="410.83" x2="313.09" y2="402.52" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="320.29" y1="359.17" x2="315.92" y2="349.07" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="320.29" y1="307.50" x2="320.29" y2="296.50" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="320.29" y1="255.83" x2="324.67" y2="245.74" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="320.29" y1="204.17" x2="327.50" y2="195.86" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="320.29" y1="152.50" x2="329.01" y2="145.80" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="320.29" y1="100.83" x2="329.82" y2="95.34" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="371.47" y1="514.17" x2="361.70" y2="509.10" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="371.47" y1="462.50" x2="362.42" y2="456.25" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="371.47" y1="410.83" x2="363.83" y2="402.92" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="371.47" y1="359.17" x2="366.69" y2="349.26" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="371.47" y1="307.50" x2="371.47" y2="296.50" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="371.47" y1="255.83" x2="376.25" y2="245.93" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="371.47" y1="204.17" x2="379.11" y2="196.25" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="371.47" y1="152.50" x2="380.52" y2="146.25" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="371.47" y1="100.83" x2="381.24" y2="95.77" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="422.65" y1="514.17" x2="412.40" y2="510.17" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="422.65" y1="462.50" x2="412.89" y2="457.42" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="422.65" y1="410.83" x2="413.97" y2="404.07" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="422.65" y1="359.17" x2="416.71" y2="349.91" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="422.65" y1="307.50" x2="422.65" y2="296.50" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="422.65" y1="255.83" x2="428.58" y2="246.57" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="422.65" y1="204.17" x2="431.32" y2="197.40" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="422.65" y1="152.50" x2="432.41" y2="147.42" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="422.65" y1="100.83" x2="432.89" y2="96.84" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="473.82" y1="514.17" x2="463.06" y2="511.91" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="473.82" y1="462.50" x2="463.23" y2="459.54" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="473.82" y1="410.83" x2="463.68" y2="406.59" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="473.82" y1="359.17" x2="465.39" y2="352.11" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="473.82" y1="307.50" x2="473.82" y2="296.50" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="473.82" y1="255.83" x2="482.26" y2="248.77" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="473.82" y1="204.17" x2="483.97" y2="199.92" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="473.82" y1="152.50" x2="484.42" y2="149.54" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="473.82" y1="100.83" x2="484.59" y2="98.58" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="525.00" y1="514.17" x2="514.00" y2="514.17" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="525.00" y1="462.50" x2="514.00" y2="462.50" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="525.00" y1="410.83" x2="514.00" y2="410.83" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="525.00" y1="359.17" x2="514.00" y2="359.17" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="525.00" y1="255.83" x2="536.00" y2="255.83" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="525.00" y1="204.17" x2="536.00" y2="204.17" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="525.00" y1="152.50" x2="536.00" y2="152.50" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="525.00" y1="100.83" x2="536.00" y2="100.83" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="576.18" y1="514.17" x2="565.41" y2="516.42" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="576.18" y1="462.50" x2="565.58" y2="465.46" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="576.18" y1="410.83" x2="566.03" y2="415.08" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="576.18" y1="359.17" x2="567.74" y2="366.23" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="576.18" y1="307.50" x2="576.18" y2="318.50" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="576.18" y1="255.83" x2="584.61" y2="262.89" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="576.18" y1="204.17" x2="586.32" y2="208.41" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="576.18" y1="152.50" x2="586.77" y2="155.46" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="576.18" y1="100.83" x2="586.94" y2="103.09" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="627.35" y1="514.17" x2="617.11" y2="518.16" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="627.35" y1="462.50" x2="617.59" y2="467.58" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="627.35" y1="410.83" x2="618.68" y2="417.60" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="627.35" y1="359.17" x2="621.42" y2="368.43" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="627.35" y1="307.50" x2="627.35" y2="318.50" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="627.35" y1="255.83" x2="633.29" y2="265.09" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="627.35" y1="204.17" x2="636.03" y2="210.93" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="627.35" y1="152.50" x2="637.11" y2="157.58" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="627.35" y1="100.83" x2="637.60" y2="104.83" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="678.53" y1="514.17" x2="668.76" y2="519.23" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="678.53" y1="462.50" x2="669.48" y2="468.75" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="678.53" y1="410.83" x2="670.89" y2="418.75" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="678.53" y1="359.17" x2="673.75" y2="369.07" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="678.53" y1="307.50" x2="678.53" y2="318.50" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="678.53" y1="255.83" x2="683.31" y2="265.74" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="678.53" y1="204.17" x2="686.17" y2="212.08" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="678.53" y1="152.50" x2="687.58" y2="158.75" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="678.53" y1="100.83" x2="688.30" y2="105.90" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="729.71" y1="514.17" x2="720.18" y2="519.66" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="729.71" y1="462.50" x2="720.99" y2="469.20" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="729.71" y1="410.83" x2="722.50" y2="419.14" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="729.71" y1="359.17" x2="725.33" y2="369.26" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="729.71" y1="307.50" x2="729.71" y2="318.50" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="729.71" y1="255.83" x2="734.08" y2="265.93" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="729.71" y1="204.17" x2="736.91" y2="212.48" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="729.71" y1="152.50" x2="738.43" y2="159.20" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="729.71" y1="100.83" x2="739.24" y2="106.33" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="780.88" y1="514.17" x2="771.27" y2="519.52" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="780.88" y1="462.50" x2="772.05" y2="469.06" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="780.88" y1="410.83" x2="773.53" y2="419.02" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="780.88" y1="359.17" x2="776.38" y2="369.20" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="780.88" y1="307.50" x2="780.88" y2="318.50" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="780.88" y1="255.83" x2="785.39" y2="265.87" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="780.88" y1="204.17" x2="788.23" y2="212.35" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="780.88" y1="152.50" x2="789.71" y2="159.06" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="780.88" y1="100.83" x2="790.49" y2="106.19" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="832.06" y1="514.17" x2="822.07" y2="518.78" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="832.06" y1="462.50" x2="822.69" y2="468.27" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="832.06" y1="410.83" x2="823.98" y2="418.30" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="832.06" y1="359.17" x2="826.82" y2="368.84" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="832.06" y1="307.50" x2="832.06" y2="318.50" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="832.06" y1="255.83" x2="837.29" y2="265.51" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="832.06" y1="204.17" x2="840.14" y2="211.63" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="832.06" y1="152.50" x2="841.42" y2="158.27" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="832.06" y1="100.83" x2="842.04" y2="105.45" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="883.24" y1="514.17" x2="872.71" y2="517.37" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="883.24" y1="462.50" x2="873.04" y2="466.64" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="883.24" y1="410.83" x2="873.84" y2="416.56" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="883.24" y1="359.17" x2="876.26" y2="367.67" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="883.24" y1="307.50" x2="883.24" y2="318.50" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="883.24" y1="255.83" x2="890.21" y2="264.34" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="883.24" y1="204.17" x2="892.63" y2="209.89" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="883.24" y1="152.50" x2="893.43" y2="156.64" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="883.24" y1="100.83" x2="893.76" y2="104.04" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="934.41" y1="514.17" x2="923.47" y2="515.33" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="934.41" y1="462.50" x2="923.52" y2="464.05" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="934.41" y1="410.83" x2="923.65" y2="413.12" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="934.41" y1="359.17" x2="924.29" y2="363.47" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="934.41" y1="307.50" x2="934.41" y2="318.50" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="934.41" y1="255.83" x2="944.53" y2="260.14" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="934.41" y1="204.17" x2="945.17" y2="206.46" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="934.41" y1="152.50" x2="945.30" y2="154.05" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<line x1="934.41" y1="100.83" x2="945.35" y2="102.00" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<circle cx="580.39" cy="319.12" r="5" fill="#d35c35"/>
+<text x="590.3859201959796" y="310.125" font-family="Arial,sans-serif" font-size="13" fill="#d35c35">(0.4, -0.2)</text>
+<text x="453.0" y="598" font-family="Arial,sans-serif" font-size="14" fill="#273140">angle α [rad]</text>
+<text x="12" y="87" font-family="Arial,sans-serif" font-size="13" fill="#273140">angular velocity ω [rad/s]</text>
+</svg>

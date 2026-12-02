@@ -5,6 +5,7 @@
 #include <ostream>
 #include <cmath>
 #include <array>
+#include <type_traits>
 
 
 namespace ASC_ode
@@ -91,7 +92,22 @@ namespace ASC_ode
   }
 
   template <size_t N, typename T = double>
-  auto operator+ (T a, const AutoDiff<N, T>& b) { return AutoDiff<N, T>(a) + b; }
+  AutoDiff<N, T> operator- (const AutoDiff<N, T>& a, const AutoDiff<N, T>& b)
+  {
+    AutoDiff<N, T> result(a.value() - b.value());
+    for (size_t i = 0; i < N; i++)
+      result.deriv()[i] = a.deriv()[i] - b.deriv()[i];
+    return result;
+  }
+
+  template <size_t N, typename T = double>
+  AutoDiff<N, T> operator- (const AutoDiff<N, T>& a)
+  {
+    AutoDiff<N, T> result(-a.value());
+    for (size_t i = 0; i < N; i++)
+      result.deriv()[i] = -a.deriv()[i];
+    return result;
+  }
 
 
   // product rule
@@ -104,9 +120,86 @@ namespace ASC_ode
     return result;
   }
 
+  template <size_t N, typename T = double>
+  AutoDiff<N, T> operator/ (const AutoDiff<N, T>& a, const AutoDiff<N, T>& b)
+  {
+    AutoDiff<N, T> result(a.value() / b.value());
+    const T denominator = b.value() * b.value();
+    for (size_t i = 0; i < N; i++)
+      result.deriv()[i] = (a.deriv()[i] * b.value() - a.value() * b.deriv()[i])
+                          / denominator;
+    return result;
+  }
+
+  template <size_t N, typename T, typename U,
+            std::enable_if_t<std::is_convertible_v<U, T>
+                             && !std::is_same_v<std::decay_t<U>, AutoDiff<N, T>>, int> = 0>
+  AutoDiff<N, T> operator+ (const AutoDiff<N, T>& a, U b)
+  {
+    return a + AutoDiff<N, T>(static_cast<T>(b));
+  }
+
+  template <size_t N, typename T, typename U,
+            std::enable_if_t<std::is_convertible_v<U, T>
+                             && !std::is_same_v<std::decay_t<U>, AutoDiff<N, T>>, int> = 0>
+  AutoDiff<N, T> operator+ (U a, const AutoDiff<N, T>& b)
+  {
+    return AutoDiff<N, T>(static_cast<T>(a)) + b;
+  }
+
+  template <size_t N, typename T, typename U,
+            std::enable_if_t<std::is_convertible_v<U, T>
+                             && !std::is_same_v<std::decay_t<U>, AutoDiff<N, T>>, int> = 0>
+  AutoDiff<N, T> operator- (const AutoDiff<N, T>& a, U b)
+  {
+    return a - AutoDiff<N, T>(static_cast<T>(b));
+  }
+
+  template <size_t N, typename T, typename U,
+            std::enable_if_t<std::is_convertible_v<U, T>
+                             && !std::is_same_v<std::decay_t<U>, AutoDiff<N, T>>, int> = 0>
+  AutoDiff<N, T> operator- (U a, const AutoDiff<N, T>& b)
+  {
+    return AutoDiff<N, T>(static_cast<T>(a)) - b;
+  }
+
+  template <size_t N, typename T, typename U,
+            std::enable_if_t<std::is_convertible_v<U, T>
+                             && !std::is_same_v<std::decay_t<U>, AutoDiff<N, T>>, int> = 0>
+  AutoDiff<N, T> operator* (const AutoDiff<N, T>& a, U b)
+  {
+    return a * AutoDiff<N, T>(static_cast<T>(b));
+  }
+
+  template <size_t N, typename T, typename U,
+            std::enable_if_t<std::is_convertible_v<U, T>
+                             && !std::is_same_v<std::decay_t<U>, AutoDiff<N, T>>, int> = 0>
+  AutoDiff<N, T> operator* (U a, const AutoDiff<N, T>& b)
+  {
+    return AutoDiff<N, T>(static_cast<T>(a)) * b;
+  }
+
+  template <size_t N, typename T, typename U,
+            std::enable_if_t<std::is_convertible_v<U, T>
+                             && !std::is_same_v<std::decay_t<U>, AutoDiff<N, T>>, int> = 0>
+  AutoDiff<N, T> operator/ (const AutoDiff<N, T>& a, U b)
+  {
+    return a / AutoDiff<N, T>(static_cast<T>(b));
+  }
+
+  template <size_t N, typename T, typename U,
+            std::enable_if_t<std::is_convertible_v<U, T>
+                             && !std::is_same_v<std::decay_t<U>, AutoDiff<N, T>>, int> = 0>
+  AutoDiff<N, T> operator/ (U a, const AutoDiff<N, T>& b)
+  {
+    return AutoDiff<N, T>(static_cast<T>(a)) / b;
+  }
+
   // sin and cos of doubles must still be found next to the AutoDiff versions
   using std::sin;
   using std::cos;
+  using std::exp;
+  using std::log;
 
   // chain rule
   template <size_t N, typename T = double>
@@ -118,6 +211,32 @@ namespace ASC_ode
     return result;
   }
 
+  template <size_t N, typename T = double>
+  AutoDiff<N, T> cos(const AutoDiff<N, T> &a)
+  {
+    AutoDiff<N, T> result(cos(a.value()));
+    for (size_t i = 0; i < N; i++)
+      result.deriv()[i] = -sin(a.value()) * a.deriv()[i];
+    return result;
+  }
+
+  template <size_t N, typename T = double>
+  AutoDiff<N, T> exp(const AutoDiff<N, T> &a)
+  {
+    AutoDiff<N, T> result(exp(a.value()));
+    for (size_t i = 0; i < N; i++)
+      result.deriv()[i] = result.value() * a.deriv()[i];
+    return result;
+  }
+
+  template <size_t N, typename T = double>
+  AutoDiff<N, T> log(const AutoDiff<N, T> &a)
+  {
+    AutoDiff<N, T> result(log(a.value()));
+    for (size_t i = 0; i < N; i++)
+      result.deriv()[i] = a.deriv()[i] / a.value();
+    return result;
+  }
 
 } // namespace ASC_ode
 

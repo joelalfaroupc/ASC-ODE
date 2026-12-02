@@ -4,6 +4,7 @@
 #include <cmath>
 #include <numbers>
 #include <stdexcept>
+#include "autodiff.hpp"
 #include "nonlinfunc.hpp"
 
 namespace ASC_ode
@@ -33,6 +34,49 @@ namespace ASC_ode
       df(1, 0) = -m_stiffness / m_mass;
     }
   };
+
+  class PendulumAD : public NonlinearFunction
+  {
+    double m_length;
+    double m_gravity;
+  public:
+    PendulumAD(double length, double gravity = 9.81)
+      : m_length(length), m_gravity(gravity)
+    {
+      if (!std::isfinite(length) || !std::isfinite(gravity)
+          || length <= 0.0 || gravity <= 0.0)
+        throw std::invalid_argument("Pendulum length and gravity must be finite and positive");
+    }
+
+    size_t dimX() const override { return 2; }
+    size_t dimF() const override { return 2; }
+
+    void evaluate(VectorView<double> x, VectorView<double> f) const override
+    {
+      T_evaluate<double>(x, f);
+    }
+
+    void evaluateDeriv(VectorView<double> x, MatrixView<double> df) const override
+    {
+      Vector<AutoDiff<2>> x_ad(2);
+      Vector<AutoDiff<2>> f_ad(2);
+      x_ad(0) = Variable<0>(x(0));
+      x_ad(1) = Variable<1>(x(1));
+      T_evaluate<AutoDiff<2>>(x_ad, f_ad);
+
+      for (size_t i = 0; i < 2; ++i)
+        for (size_t j = 0; j < 2; ++j)
+          df(i, j) = f_ad(i).deriv()[j];
+    }
+
+    template <typename T>
+    void T_evaluate(VectorView<T> x, VectorView<T> f) const
+    {
+      f(0) = x(1);
+      f(1) = -m_gravity / m_length * sin(x(0));
+    }
+  };
+
 
   // RC*U' + U = cos(100*pi*t). Autonomous state (U, t), with t' = 1.
   class RCCircuit : public NonlinearFunction
