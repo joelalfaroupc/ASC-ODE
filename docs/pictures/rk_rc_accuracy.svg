@@ -1,0 +1,249 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1500" viewBox="0 0 1240 1500" role="img">
+<title>RC circuit: accuracy and stiff stability</title>
+<desc>T=0.02; RC=1 or 1e-4. Finite divergent errors are retained; solver failures are listed in the CSV/report.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<text x="620.00" y="35.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" fill="#273140">RC circuit: accuracy and stiff stability</text>
+<text x="620.00" y="65.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#273140">T=0.02; RC=1 or 1e-4. Finite divergent errors are retained; solver failures are listed in the CSV/report.</text>
+<text x="320.00" y="112.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#273140">nonstiff: Explicit</text>
+<defs><clipPath id="panel-0"><rect x="110.0" y="135" width="480.0" height="310"/></clipPath></defs>
+<path d="M 110.00 135.00 V 445.00" stroke="#e4e8ec"/>
+<text x="110.00" y="464.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-5</text>
+<path d="M 350.00 135.00 V 445.00" stroke="#e4e8ec"/>
+<text x="350.00" y="464.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-4</text>
+<path d="M 590.00 135.00 V 445.00" stroke="#e4e8ec"/>
+<text x="590.00" y="464.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-3</text>
+<path d="M 110.00 445.00 H 590.00" stroke="#e4e8ec"/>
+<text x="101.00" y="449.00" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-16</text>
+<path d="M 110.00 367.50 H 590.00" stroke="#e4e8ec"/>
+<text x="101.00" y="371.50" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-13</text>
+<path d="M 110.00 290.00 H 590.00" stroke="#e4e8ec"/>
+<text x="101.00" y="294.00" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-10</text>
+<path d="M 110.00 212.50 H 590.00" stroke="#e4e8ec"/>
+<text x="101.00" y="216.50" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-7</text>
+<path d="M 110.00 135.00 H 590.00" stroke="#e4e8ec"/>
+<text x="101.00" y="139.00" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-4</text>
+<rect x="110.0" y="135" width="480.0" height="310" fill="none" stroke="#8b959f"/>
+<text x="350.00" y="486.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#273140">Time step tau</text>
+<text transform="translate(45.00,290.00) rotate(-90)" text-anchor="middle" font-family="Arial,sans-serif" font-size="14">Maximum voltage error</text>
+<g clip-path="url(#panel-0)">
+<polyline points="110.00,260.97 350.00,209.30 590.00,157.59" fill="none" stroke="#2366bd" stroke-width="2"/>
+<circle cx="110.00" cy="260.97" r="2.7" fill="#2366bd"/>
+<circle cx="350.00" cy="209.30" r="2.7" fill="#2366bd"/>
+<circle cx="590.00" cy="157.59" r="2.7" fill="#2366bd"/>
+<polyline points="110.00,426.14 350.00,340.73 590.00,237.37" fill="none" stroke="#d35c35" stroke-width="2"/>
+<circle cx="110.00" cy="426.14" r="2.7" fill="#d35c35"/>
+<circle cx="350.00" cy="340.73" r="2.7" fill="#d35c35"/>
+<circle cx="590.00" cy="237.37" r="2.7" fill="#d35c35"/>
+</g>
+<path d="M 95.0 498 h 24" stroke="#2366bd" stroke-width="2"/>
+<text x="126.00" y="502.00" text-anchor="start" font-family="Arial,sans-serif" font-size="13" fill="#273140">rk2</text>
+<path d="M 335.0 498 h 24" stroke="#d35c35" stroke-width="2"/>
+<text x="366.00" y="502.00" text-anchor="start" font-family="Arial,sans-serif" font-size="13" fill="#273140">rk4</text>
+<text x="920.00" y="112.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#273140">nonstiff: Gauss-Legendre</text>
+<defs><clipPath id="panel-1"><rect x="710.0" y="135" width="480.0" height="310"/></clipPath></defs>
+<path d="M 710.00 135.00 V 445.00" stroke="#e4e8ec"/>
+<text x="710.00" y="464.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-5</text>
+<path d="M 950.00 135.00 V 445.00" stroke="#e4e8ec"/>
+<text x="950.00" y="464.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-4</text>
+<path d="M 1190.00 135.00 V 445.00" stroke="#e4e8ec"/>
+<text x="1190.00" y="464.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-3</text>
+<path d="M 710.00 445.00 H 1190.00" stroke="#e4e8ec"/>
+<text x="701.00" y="449.00" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-17</text>
+<path d="M 710.00 373.46 H 1190.00" stroke="#e4e8ec"/>
+<text x="701.00" y="377.46" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-14</text>
+<path d="M 710.00 301.92 H 1190.00" stroke="#e4e8ec"/>
+<text x="701.00" y="305.92" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-11</text>
+<path d="M 710.00 230.38 H 1190.00" stroke="#e4e8ec"/>
+<text x="701.00" y="234.38" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-8</text>
+<path d="M 710.00 158.85 H 1190.00" stroke="#e4e8ec"/>
+<text x="701.00" y="162.85" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-5</text>
+<path d="M 710.00 135.00 H 1190.00" stroke="#e4e8ec"/>
+<text x="701.00" y="139.00" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-4</text>
+<rect x="710.0" y="135" width="480.0" height="310" fill="none" stroke="#8b959f"/>
+<text x="950.00" y="486.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#273140">Time step tau</text>
+<text transform="translate(645.00,290.00) rotate(-90)" text-anchor="middle" font-family="Arial,sans-serif" font-size="14">Maximum voltage error</text>
+<g clip-path="url(#panel-1)">
+<polyline points="710.00,251.41 950.00,203.72 1190.00,155.99" fill="none" stroke="#2366bd" stroke-width="2"/>
+<circle cx="710.00" cy="251.41" r="2.7" fill="#2366bd"/>
+<circle cx="950.00" cy="203.72" r="2.7" fill="#2366bd"/>
+<circle cx="1190.00" cy="155.99" r="2.7" fill="#2366bd"/>
+<polyline points="710.00,406.50 950.00,329.11 1190.00,233.69" fill="none" stroke="#d35c35" stroke-width="2"/>
+<circle cx="710.00" cy="406.50" r="2.7" fill="#d35c35"/>
+<circle cx="950.00" cy="329.11" r="2.7" fill="#d35c35"/>
+<circle cx="1190.00" cy="233.69" r="2.7" fill="#d35c35"/>
+<polyline points="710.00,390.64 950.00,423.46 1190.00,321.25" fill="none" stroke="#368752" stroke-width="2"/>
+<circle cx="710.00" cy="390.64" r="2.7" fill="#368752"/>
+<circle cx="950.00" cy="423.46" r="2.7" fill="#368752"/>
+<circle cx="1190.00" cy="321.25" r="2.7" fill="#368752"/>
+</g>
+<path d="M 695.0 498 h 24" stroke="#2366bd" stroke-width="2"/>
+<text x="726.00" y="502.00" text-anchor="start" font-family="Arial,sans-serif" font-size="13" fill="#273140">gauss1</text>
+<path d="M 935.0 498 h 24" stroke="#d35c35" stroke-width="2"/>
+<text x="966.00" y="502.00" text-anchor="start" font-family="Arial,sans-serif" font-size="13" fill="#273140">gauss2</text>
+<path d="M 695.0 521 h 24" stroke="#368752" stroke-width="2"/>
+<text x="726.00" y="525.00" text-anchor="start" font-family="Arial,sans-serif" font-size="13" fill="#273140">gauss3</text>
+<text x="320.00" y="572.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#273140">nonstiff: Radau IIA</text>
+<defs><clipPath id="panel-2"><rect x="110.0" y="595" width="480.0" height="310"/></clipPath></defs>
+<path d="M 110.00 595.00 V 905.00" stroke="#e4e8ec"/>
+<text x="110.00" y="924.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-5</text>
+<path d="M 350.00 595.00 V 905.00" stroke="#e4e8ec"/>
+<text x="350.00" y="924.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-4</text>
+<path d="M 590.00 595.00 V 905.00" stroke="#e4e8ec"/>
+<text x="590.00" y="924.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-3</text>
+<path d="M 110.00 905.00 H 590.00" stroke="#e4e8ec"/>
+<text x="101.00" y="909.00" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-16</text>
+<path d="M 110.00 833.46 H 590.00" stroke="#e4e8ec"/>
+<text x="101.00" y="837.46" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-13</text>
+<path d="M 110.00 761.92 H 590.00" stroke="#e4e8ec"/>
+<text x="101.00" y="765.92" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-10</text>
+<path d="M 110.00 690.38 H 590.00" stroke="#e4e8ec"/>
+<text x="101.00" y="694.38" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-7</text>
+<path d="M 110.00 618.85 H 590.00" stroke="#e4e8ec"/>
+<text x="101.00" y="622.85" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-4</text>
+<path d="M 110.00 595.00 H 590.00" stroke="#e4e8ec"/>
+<text x="101.00" y="599.00" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-3</text>
+<rect x="110.0" y="595" width="480.0" height="310" fill="none" stroke="#8b959f"/>
+<text x="350.00" y="946.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#273140">Time step tau</text>
+<text transform="translate(45.00,750.00) rotate(-90)" text-anchor="middle" font-family="Arial,sans-serif" font-size="14">Maximum voltage error</text>
+<g clip-path="url(#panel-2)">
+<polyline points="110.00,642.74 350.00,618.90 590.00,595.06" fill="none" stroke="#2366bd" stroke-width="2"/>
+<circle cx="110.00" cy="642.74" r="2.7" fill="#2366bd"/>
+<circle cx="350.00" cy="618.90" r="2.7" fill="#2366bd"/>
+<circle cx="590.00" cy="595.06" r="2.7" fill="#2366bd"/>
+<polyline points="110.00,810.60 350.00,739.06 590.00,667.49" fill="none" stroke="#d35c35" stroke-width="2"/>
+<circle cx="110.00" cy="810.60" r="2.7" fill="#d35c35"/>
+<circle cx="350.00" cy="739.06" r="2.7" fill="#d35c35"/>
+<circle cx="590.00" cy="667.49" r="2.7" fill="#d35c35"/>
+<polyline points="110.00,883.77 350.00,870.85 590.00,751.63" fill="none" stroke="#368752" stroke-width="2"/>
+<circle cx="110.00" cy="883.77" r="2.7" fill="#368752"/>
+<circle cx="350.00" cy="870.85" r="2.7" fill="#368752"/>
+<circle cx="590.00" cy="751.63" r="2.7" fill="#368752"/>
+</g>
+<path d="M 95.0 958 h 24" stroke="#2366bd" stroke-width="2"/>
+<text x="126.00" y="962.00" text-anchor="start" font-family="Arial,sans-serif" font-size="13" fill="#273140">radau1</text>
+<path d="M 335.0 958 h 24" stroke="#d35c35" stroke-width="2"/>
+<text x="366.00" y="962.00" text-anchor="start" font-family="Arial,sans-serif" font-size="13" fill="#273140">radau2</text>
+<path d="M 95.0 981 h 24" stroke="#368752" stroke-width="2"/>
+<text x="126.00" y="985.00" text-anchor="start" font-family="Arial,sans-serif" font-size="13" fill="#273140">radau3</text>
+<text x="920.00" y="572.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#273140">stiff: Explicit</text>
+<defs><clipPath id="panel-3"><rect x="710.0" y="595" width="480.0" height="310"/></clipPath></defs>
+<path d="M 710.00 595.00 V 905.00" stroke="#e4e8ec"/>
+<text x="710.00" y="924.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-5</text>
+<path d="M 950.00 595.00 V 905.00" stroke="#e4e8ec"/>
+<text x="950.00" y="924.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-4</text>
+<path d="M 1190.00 595.00 V 905.00" stroke="#e4e8ec"/>
+<text x="1190.00" y="924.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-3</text>
+<path d="M 710.00 905.00 H 1190.00" stroke="#e4e8ec"/>
+<text x="701.00" y="909.00" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-7</text>
+<path d="M 710.00 839.74 H 1190.00" stroke="#e4e8ec"/>
+<text x="701.00" y="843.74" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e5</text>
+<path d="M 710.00 774.47 H 1190.00" stroke="#e4e8ec"/>
+<text x="701.00" y="778.47" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e17</text>
+<path d="M 710.00 709.21 H 1190.00" stroke="#e4e8ec"/>
+<text x="701.00" y="713.21" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e29</text>
+<path d="M 710.00 643.95 H 1190.00" stroke="#e4e8ec"/>
+<text x="701.00" y="647.95" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e41</text>
+<path d="M 710.00 595.00 H 1190.00" stroke="#e4e8ec"/>
+<text x="701.00" y="599.00" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e50</text>
+<rect x="710.0" y="595" width="480.0" height="310" fill="none" stroke="#8b959f"/>
+<text x="950.00" y="946.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#273140">Time step tau</text>
+<text transform="translate(645.00,750.00) rotate(-90)" text-anchor="middle" font-family="Arial,sans-serif" font-size="14">Maximum voltage error</text>
+<g clip-path="url(#panel-3)">
+<polyline points="710.00,884.22 950.00,871.71 1190.00,691.50" fill="none" stroke="#2366bd" stroke-width="2"/>
+<circle cx="710.00" cy="884.22" r="2.7" fill="#2366bd"/>
+<circle cx="950.00" cy="871.71" r="2.7" fill="#2366bd"/>
+<circle cx="1190.00" cy="691.50" r="2.7" fill="#2366bd"/>
+<polyline points="710.00,902.15 950.00,878.61 1190.00,598.92" fill="none" stroke="#d35c35" stroke-width="2"/>
+<circle cx="710.00" cy="902.15" r="2.7" fill="#d35c35"/>
+<circle cx="950.00" cy="878.61" r="2.7" fill="#d35c35"/>
+<circle cx="1190.00" cy="598.92" r="2.7" fill="#d35c35"/>
+</g>
+<path d="M 695.0 958 h 24" stroke="#2366bd" stroke-width="2"/>
+<text x="726.00" y="962.00" text-anchor="start" font-family="Arial,sans-serif" font-size="13" fill="#273140">rk2</text>
+<path d="M 935.0 958 h 24" stroke="#d35c35" stroke-width="2"/>
+<text x="966.00" y="962.00" text-anchor="start" font-family="Arial,sans-serif" font-size="13" fill="#273140">rk4</text>
+<text x="320.00" y="1032.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#273140">stiff: Gauss-Legendre</text>
+<defs><clipPath id="panel-4"><rect x="110.0" y="1055" width="480.0" height="310"/></clipPath></defs>
+<path d="M 110.00 1055.00 V 1365.00" stroke="#e4e8ec"/>
+<text x="110.00" y="1384.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-5</text>
+<path d="M 350.00 1055.00 V 1365.00" stroke="#e4e8ec"/>
+<text x="350.00" y="1384.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-4</text>
+<path d="M 590.00 1055.00 V 1365.00" stroke="#e4e8ec"/>
+<text x="590.00" y="1384.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-3</text>
+<path d="M 110.00 1365.00 H 590.00" stroke="#e4e8ec"/>
+<text x="101.00" y="1369.00" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-12</text>
+<path d="M 110.00 1287.50 H 590.00" stroke="#e4e8ec"/>
+<text x="101.00" y="1291.50" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-9</text>
+<path d="M 110.00 1210.00 H 590.00" stroke="#e4e8ec"/>
+<text x="101.00" y="1214.00" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-6</text>
+<path d="M 110.00 1132.50 H 590.00" stroke="#e4e8ec"/>
+<text x="101.00" y="1136.50" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-3</text>
+<path d="M 110.00 1055.00 H 590.00" stroke="#e4e8ec"/>
+<text x="101.00" y="1059.00" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e0</text>
+<rect x="110.0" y="1055" width="480.0" height="310" fill="none" stroke="#8b959f"/>
+<text x="350.00" y="1406.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#273140">Time step tau</text>
+<text transform="translate(45.00,1210.00) rotate(-90)" text-anchor="middle" font-family="Arial,sans-serif" font-size="14">Maximum voltage error</text>
+<g clip-path="url(#panel-4)">
+<polyline points="110.00,1145.74 350.00,1092.74 590.00,1059.22" fill="none" stroke="#2366bd" stroke-width="2"/>
+<circle cx="110.00" cy="1145.74" r="2.7" fill="#2366bd"/>
+<circle cx="350.00" cy="1092.74" r="2.7" fill="#2366bd"/>
+<circle cx="590.00" cy="1059.22" r="2.7" fill="#2366bd"/>
+<polyline points="110.00,1243.37 350.00,1139.39 590.00,1068.43" fill="none" stroke="#d35c35" stroke-width="2"/>
+<circle cx="110.00" cy="1243.37" r="2.7" fill="#d35c35"/>
+<circle cx="350.00" cy="1139.39" r="2.7" fill="#d35c35"/>
+<circle cx="590.00" cy="1068.43" r="2.7" fill="#d35c35"/>
+<polyline points="110.00,1350.48 350.00,1195.05 590.00,1081.31" fill="none" stroke="#368752" stroke-width="2"/>
+<circle cx="110.00" cy="1350.48" r="2.7" fill="#368752"/>
+<circle cx="350.00" cy="1195.05" r="2.7" fill="#368752"/>
+<circle cx="590.00" cy="1081.31" r="2.7" fill="#368752"/>
+</g>
+<path d="M 95.0 1418 h 24" stroke="#2366bd" stroke-width="2"/>
+<text x="126.00" y="1422.00" text-anchor="start" font-family="Arial,sans-serif" font-size="13" fill="#273140">gauss1</text>
+<path d="M 335.0 1418 h 24" stroke="#d35c35" stroke-width="2"/>
+<text x="366.00" y="1422.00" text-anchor="start" font-family="Arial,sans-serif" font-size="13" fill="#273140">gauss2</text>
+<path d="M 95.0 1441 h 24" stroke="#368752" stroke-width="2"/>
+<text x="126.00" y="1445.00" text-anchor="start" font-family="Arial,sans-serif" font-size="13" fill="#273140">gauss3</text>
+<text x="920.00" y="1032.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#273140">stiff: Radau IIA</text>
+<defs><clipPath id="panel-5"><rect x="710.0" y="1055" width="480.0" height="310"/></clipPath></defs>
+<path d="M 710.00 1055.00 V 1365.00" stroke="#e4e8ec"/>
+<text x="710.00" y="1384.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-5</text>
+<path d="M 950.00 1055.00 V 1365.00" stroke="#e4e8ec"/>
+<text x="950.00" y="1384.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-4</text>
+<path d="M 1190.00 1055.00 V 1365.00" stroke="#e4e8ec"/>
+<text x="1190.00" y="1384.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-3</text>
+<path d="M 710.00 1365.00 H 1190.00" stroke="#e4e8ec"/>
+<text x="701.00" y="1369.00" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-10</text>
+<path d="M 710.00 1303.00 H 1190.00" stroke="#e4e8ec"/>
+<text x="701.00" y="1307.00" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-8</text>
+<path d="M 710.00 1241.00 H 1190.00" stroke="#e4e8ec"/>
+<text x="701.00" y="1245.00" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-6</text>
+<path d="M 710.00 1179.00 H 1190.00" stroke="#e4e8ec"/>
+<text x="701.00" y="1183.00" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-4</text>
+<path d="M 710.00 1117.00 H 1190.00" stroke="#e4e8ec"/>
+<text x="701.00" y="1121.00" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-2</text>
+<path d="M 710.00 1055.00 H 1190.00" stroke="#e4e8ec"/>
+<text x="701.00" y="1059.00" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e0</text>
+<rect x="710.0" y="1055" width="480.0" height="310" fill="none" stroke="#8b959f"/>
+<text x="950.00" y="1406.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#273140">Time step tau</text>
+<text transform="translate(645.00,1210.00) rotate(-90)" text-anchor="middle" font-family="Arial,sans-serif" font-size="14">Maximum voltage error</text>
+<g clip-path="url(#panel-5)">
+<polyline points="710.00,1109.33 950.00,1082.24 1190.00,1086.67" fill="none" stroke="#2366bd" stroke-width="2"/>
+<circle cx="710.00" cy="1109.33" r="2.7" fill="#2366bd"/>
+<circle cx="950.00" cy="1082.24" r="2.7" fill="#2366bd"/>
+<circle cx="1190.00" cy="1086.67" r="2.7" fill="#2366bd"/>
+<polyline points="710.00,1219.40 950.00,1128.56 1190.00,1086.57" fill="none" stroke="#d35c35" stroke-width="2"/>
+<circle cx="710.00" cy="1219.40" r="2.7" fill="#d35c35"/>
+<circle cx="950.00" cy="1128.56" r="2.7" fill="#d35c35"/>
+<circle cx="1190.00" cy="1086.57" r="2.7" fill="#d35c35"/>
+<polyline points="710.00,1343.28 950.00,1189.74 1190.00,1094.90" fill="none" stroke="#368752" stroke-width="2"/>
+<circle cx="710.00" cy="1343.28" r="2.7" fill="#368752"/>
+<circle cx="950.00" cy="1189.74" r="2.7" fill="#368752"/>
+<circle cx="1190.00" cy="1094.90" r="2.7" fill="#368752"/>
+</g>
+<path d="M 695.0 1418 h 24" stroke="#2366bd" stroke-width="2"/>
+<text x="726.00" y="1422.00" text-anchor="start" font-family="Arial,sans-serif" font-size="13" fill="#273140">radau1</text>
+<path d="M 935.0 1418 h 24" stroke="#d35c35" stroke-width="2"/>
+<text x="966.00" y="1422.00" text-anchor="start" font-family="Arial,sans-serif" font-size="13" fill="#273140">radau2</text>
+<path d="M 695.0 1441 h 24" stroke="#368752" stroke-width="2"/>
+<text x="726.00" y="1445.00" text-anchor="start" font-family="Arial,sans-serif" font-size="13" fill="#273140">radau3</text>
+</svg>

@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="1500" viewBox="0 0 980 1500" role="img">
+<title>Long-time mass-spring accuracy</title>
+<desc>T=40pi, m=k=1; actual steps chosen to land exactly on the endpoint.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<text x="490.00" y="35.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" fill="#273140">Long-time mass-spring accuracy</text>
+<text x="490.00" y="65.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#273140">T=40pi, m=k=1; actual steps chosen to land exactly on the endpoint.</text>
+<text x="490.00" y="112.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#273140">Explicit</text>
+<defs><clipPath id="panel-0"><rect x="110.0" y="135" width="820.0" height="310"/></clipPath></defs>
+<path d="M 110.00 135.00 V 445.00" stroke="#e4e8ec"/>
+<text x="110.00" y="464.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-2</text>
+<path d="M 520.00 135.00 V 445.00" stroke="#e4e8ec"/>
+<text x="520.00" y="464.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-1</text>
+<path d="M 930.00 135.00 V 445.00" stroke="#e4e8ec"/>
+<text x="930.00" y="464.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e0</text>
+<path d="M 110.00 445.00 H 930.00" stroke="#e4e8ec"/>
+<text x="101.00" y="449.00" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-4</text>
+<path d="M 110.00 383.00 H 930.00" stroke="#e4e8ec"/>
+<text x="101.00" y="387.00" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-3</text>
+<path d="M 110.00 321.00 H 930.00" stroke="#e4e8ec"/>
+<text x="101.00" y="325.00" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-2</text>
+<path d="M 110.00 259.00 H 930.00" stroke="#e4e8ec"/>
+<text x="101.00" y="263.00" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-1</text>
+<path d="M 110.00 197.00 H 930.00" stroke="#e4e8ec"/>
+<text x="101.00" y="201.00" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e0</text>
+<path d="M 110.00 135.00 H 930.00" stroke="#e4e8ec"/>
+<text x="101.00" y="139.00" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e1</text>
+<rect x="110.0" y="135" width="820.0" height="310" fill="none" stroke="#8b959f"/>
+<text x="520.00" y="486.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#273140">Time step tau</text>
+<text transform="translate(45.00,290.00) rotate(-90)" text-anchor="middle" font-family="Arial,sans-serif" font-size="14">Endpoint error</text>
+<g clip-path="url(#panel-0)">
+<polyline points="519.95,238.95 643.23,200.91 766.37,161.76" fill="none" stroke="#2366bd" stroke-width="2"/>
+<circle cx="519.95" cy="238.95" r="2.7" fill="#2366bd"/>
+<circle cx="643.23" cy="200.91" r="2.7" fill="#2366bd"/>
+<circle cx="766.37" cy="161.76" r="2.7" fill="#2366bd"/>
+<polyline points="519.95,443.79 643.23,369.23 766.37,294.89" fill="none" stroke="#d35c35" stroke-width="2"/>
+<circle cx="519.95" cy="443.79" r="2.7" fill="#d35c35"/>
+<circle cx="643.23" cy="369.23" r="2.7" fill="#d35c35"/>
+<circle cx="766.37" cy="294.89" r="2.7" fill="#d35c35"/>
+</g>
+<path d="M 95.0 498 h 24" stroke="#2366bd" stroke-width="2"/>
+<text x="126.00" y="502.00" text-anchor="start" font-family="Arial,sans-serif" font-size="13" fill="#273140">rk2</text>
+<path d="M 505.0 498 h 24" stroke="#d35c35" stroke-width="2"/>
+<text x="536.00" y="502.00" text-anchor="start" font-family="Arial,sans-serif" font-size="13" fill="#273140">rk4</text>
+<text x="490.00" y="572.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#273140">Gauss-Legendre</text>
+<defs><clipPath id="panel-1"><rect x="110.0" y="595" width="820.0" height="310"/></clipPath></defs>
+<path d="M 110.00 595.00 V 905.00" stroke="#e4e8ec"/>
+<text x="110.00" y="924.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-2</text>
+<path d="M 520.00 595.00 V 905.00" stroke="#e4e8ec"/>
+<text x="520.00" y="924.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-1</text>
+<path d="M 930.00 595.00 V 905.00" stroke="#e4e8ec"/>
+<text x="930.00" y="924.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e0</text>
+<path d="M 110.00 905.00 H 930.00" stroke="#e4e8ec"/>
+<text x="101.00" y="909.00" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-9</text>
+<path d="M 110.00 843.00 H 930.00" stroke="#e4e8ec"/>
+<text x="101.00" y="847.00" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-7</text>
+<path d="M 110.00 781.00 H 930.00" stroke="#e4e8ec"/>
+<text x="101.00" y="785.00" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-5</text>
+<path d="M 110.00 719.00 H 930.00" stroke="#e4e8ec"/>
+<text x="101.00" y="723.00" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-3</text>
+<path d="M 110.00 657.00 H 930.00" stroke="#e4e8ec"/>
+<text x="101.00" y="661.00" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-1</text>
+<path d="M 110.00 595.00 H 930.00" stroke="#e4e8ec"/>
+<text x="101.00" y="599.00" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e1</text>
+<rect x="110.0" y="595" width="820.0" height="310" fill="none" stroke="#8b959f"/>
+<text x="520.00" y="946.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#273140">Time step tau</text>
+<text transform="translate(45.00,750.00) rotate(-90)" text-anchor="middle" font-family="Arial,sans-serif" font-size="14">Endpoint error</text>
+<g clip-path="url(#panel-1)">
+<polyline points="519.95,656.41 643.23,637.92 766.37,620.96" fill="none" stroke="#2366bd" stroke-width="2"/>
+<circle cx="519.95" cy="656.41" r="2.7" fill="#2366bd"/>
+<circle cx="643.23" cy="637.92" r="2.7" fill="#2366bd"/>
+<circle cx="766.37" cy="620.96" r="2.7" fill="#2366bd"/>
+<polyline points="519.95,773.53 643.23,736.26 766.37,699.12" fill="none" stroke="#d35c35" stroke-width="2"/>
+<circle cx="519.95" cy="773.53" r="2.7" fill="#d35c35"/>
+<circle cx="643.23" cy="736.26" r="2.7" fill="#d35c35"/>
+<circle cx="766.37" cy="699.12" r="2.7" fill="#d35c35"/>
+<polyline points="519.95,902.06 643.23,846.15 766.37,790.35" fill="none" stroke="#368752" stroke-width="2"/>
+<circle cx="519.95" cy="902.06" r="2.7" fill="#368752"/>
+<circle cx="643.23" cy="846.15" r="2.7" fill="#368752"/>
+<circle cx="766.37" cy="790.35" r="2.7" fill="#368752"/>
+</g>
+<path d="M 95.0 958 h 24" stroke="#2366bd" stroke-width="2"/>
+<text x="126.00" y="962.00" text-anchor="start" font-family="Arial,sans-serif" font-size="13" fill="#273140">gauss1</text>
+<path d="M 505.0 958 h 24" stroke="#d35c35" stroke-width="2"/>
+<text x="536.00" y="962.00" text-anchor="start" font-family="Arial,sans-serif" font-size="13" fill="#273140">gauss2</text>
+<path d="M 95.0 981 h 24" stroke="#368752" stroke-width="2"/>
+<text x="126.00" y="985.00" text-anchor="start" font-family="Arial,sans-serif" font-size="13" fill="#273140">gauss3</text>
+<text x="490.00" y="1032.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#273140">Radau IIA</text>
+<defs><clipPath id="panel-2"><rect x="110.0" y="1055" width="820.0" height="310"/></clipPath></defs>
+<path d="M 110.00 1055.00 V 1365.00" stroke="#e4e8ec"/>
+<text x="110.00" y="1384.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-2</text>
+<path d="M 520.00 1055.00 V 1365.00" stroke="#e4e8ec"/>
+<text x="520.00" y="1384.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-1</text>
+<path d="M 930.00 1055.00 V 1365.00" stroke="#e4e8ec"/>
+<text x="930.00" y="1384.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e0</text>
+<path d="M 110.00 1365.00 H 930.00" stroke="#e4e8ec"/>
+<text x="101.00" y="1369.00" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-7</text>
+<path d="M 110.00 1287.50 H 930.00" stroke="#e4e8ec"/>
+<text x="101.00" y="1291.50" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-5</text>
+<path d="M 110.00 1210.00 H 930.00" stroke="#e4e8ec"/>
+<text x="101.00" y="1214.00" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-3</text>
+<path d="M 110.00 1132.50 H 930.00" stroke="#e4e8ec"/>
+<text x="101.00" y="1136.50" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e-1</text>
+<path d="M 110.00 1055.00 H 930.00" stroke="#e4e8ec"/>
+<text x="101.00" y="1059.00" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#273140">1e1</text>
+<rect x="110.0" y="1055" width="820.0" height="310" fill="none" stroke="#8b959f"/>
+<text x="520.00" y="1406.00" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#273140">Time step tau</text>
+<text transform="translate(45.00,1210.00) rotate(-90)" text-anchor="middle" font-family="Arial,sans-serif" font-size="14">Endpoint error</text>
+<g clip-path="url(#panel-2)">
+<polyline points="519.95,1093.78 643.23,1093.75 766.37,1093.75" fill="none" stroke="#2366bd" stroke-width="2"/>
+<circle cx="519.95" cy="1093.78" r="2.7" fill="#2366bd"/>
+<circle cx="643.23" cy="1093.75" r="2.7" fill="#2366bd"/>
+<circle cx="766.37" cy="1093.75" r="2.7" fill="#2366bd"/>
+<polyline points="519.95,1200.67 643.23,1165.85 766.37,1131.88" fill="none" stroke="#d35c35" stroke-width="2"/>
+<circle cx="519.95" cy="1200.67" r="2.7" fill="#d35c35"/>
+<circle cx="643.23" cy="1165.85" r="2.7" fill="#d35c35"/>
+<circle cx="766.37" cy="1131.88" r="2.7" fill="#d35c35"/>
+<polyline points="519.95,1355.66 643.23,1297.42 766.37,1239.33" fill="none" stroke="#368752" stroke-width="2"/>
+<circle cx="519.95" cy="1355.66" r="2.7" fill="#368752"/>
+<circle cx="643.23" cy="1297.42" r="2.7" fill="#368752"/>
+<circle cx="766.37" cy="1239.33" r="2.7" fill="#368752"/>
+</g>
+<path d="M 95.0 1418 h 24" stroke="#2366bd" stroke-width="2"/>
+<text x="126.00" y="1422.00" text-anchor="start" font-family="Arial,sans-serif" font-size="13" fill="#273140">radau1</text>
+<path d="M 505.0 1418 h 24" stroke="#d35c35" stroke-width="2"/>
+<text x="536.00" y="1422.00" text-anchor="start" font-family="Arial,sans-serif" font-size="13" fill="#273140">radau2</text>
+<path d="M 95.0 1441 h 24" stroke="#368752" stroke-width="2"/>
+<text x="126.00" y="1445.00" text-anchor="start" font-family="Arial,sans-serif" font-size="13" fill="#273140">radau3</text>
+</svg>
