@@ -136,8 +136,15 @@ addx = Value: Value: 2, Deriv: [1], Deriv: [Value: 1, Deriv: [0]]
 addx*addx = Value: Value: 4, Deriv: [4], Deriv: [Value: 4, Deriv: [2]]
 sin(addx) = Value: Value: 0.909297, Deriv: [-0.416147], Deriv: [Value: -0.416147, Deriv: [-0.909297]]
 ```
+## Automated test results
 
-## Build, run, and regenerate the results
+The focused tests in [`tests/test_autodiff.cpp`](../tests/test_autodiff.cpp)
+check arithmetic with scalar operands and gradient propagation, the
+derivatives of `cos`, `exp`, and `log`, nested differentiation, Legendre
+polynomial values and derivatives, and the pendulum Jacobian. All four focused
+AutoDiff, Legendre, and pendulum tests passed when run with the Debug build.
+
+## Check the tests and regenerate the results
 
 Run these commands from the repository root in the VS Code PowerShell
 terminal. The executable writes the CSV into `demos/`; the plotting script
@@ -145,6 +152,8 @@ reads it from there and creates both SVG plots in `docs/pictures/`.
 
 ```powershell
 cmake -S . -B build
+cmake --build build --config Debug --target ode_tests
+ctest --test-dir build -C Debug --output-on-failure -R "AutoDiff|Legendre|Pendulum"
 cmake --build build --config Debug --target demo_autodiff
 .\build\Debug\demo_autodiff.exe
 python .\demos\plot_legendre.py
