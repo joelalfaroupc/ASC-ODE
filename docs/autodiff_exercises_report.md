@@ -62,6 +62,17 @@ At the sample point `x = 0.3`, the computed values are:
 The sampled values and derivatives are in
 [`demos/legendre.csv`](../demos/legendre.csv).
 
+### Interpretation
+
+The derivative plot gives the slope of each polynomial at every point: a
+positive derivative means the curve is increasing, a negative derivative
+means it is decreasing, and a zero derivative marks a horizontal tangent.
+For example, at $x=0.3$, $P_2'(x)=0.9$ while $P_3'(x)=-0.825$, so $P_2$ is
+increasing and $P_3$ is decreasing there. $P_0$ is constant, which is why its
+derivative is zero everywhere; $P_1(x)=x$ has constant derivative one.
+AutoDiff obtains these slopes by propagating derivatives through the
+recurrence, without a separate formula for each polynomial.
+
 ## AutoDiff and the pendulum
 
 The pendulum state is `x = (alpha, omega)`, where `omega = alpha'`. Its
@@ -93,6 +104,24 @@ The phase-plane plot shows the vector field for the same pendulum parameters;
 the highlighted point is the sample state used for the printed result.
 
 ![Pendulum phase-plane vector field](pictures/pendulum.svg)
+
+### Interpretation
+
+At the highlighted state, the angular velocity is $-0.2$ rad/s and the
+angular acceleration is approximately $-1.9101$ rad/s$^2$. Both are negative,
+so the angle is decreasing and is accelerating further in the negative
+direction at that instant. The acceleration opposes the positive angular
+displacement, as expected for a restoring pendulum torque.
+
+The Jacobian describes how the right-hand side changes with the state. Its
+entry $J_{0,1}=1$ expresses that the rate of change of angle is the angular
+velocity. The entry $J_{1,0}\approx-4.5178$ is the sensitivity of angular
+acceleration to angle at the sample state; the negative sign is consistent
+with the restoring force near the bottom equilibrium. The zero $J_{1,1}$
+shows that this ideal pendulum model has no direct dependence of angular
+acceleration on angular velocity (no damping). The Jacobian is computed by
+AutoDiff, while the plotted arrows show the direction of the state derivative
+throughout the displayed phase plane.
 
 The demo also prints the AutoDiff checks supplied for this exercise:
 
