@@ -44,7 +44,7 @@ TEST_CASE("AutoDiff elementary functions propagate derivatives", "[autodiff]")
 
   const AutoDiff<1, AutoDiff<1>> nested{
     Variable<0, AutoDiff<1>>(AutoDiff<1>(Variable<0>(2.0)))};
-  REQUIRE(sin(nested * nested).deriv()[0].deriv()[0].value()
+  REQUIRE(sin(nested * nested).deriv()[0].deriv()[0]
           == Approx(2.0 * std::cos(4.0) - 16.0 * std::sin(4.0)));
 }
 

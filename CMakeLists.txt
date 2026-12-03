@@ -12,6 +12,9 @@ add_subdirectory (nanoblas)
 add_executable (test_ode demos/test_ode.cpp)
 target_link_libraries (test_ode PUBLIC nanoblas)
 
+add_executable(demo_runge_kutta demos/demo_runge_kutta.cpp)
+target_link_libraries(demo_runge_kutta PRIVATE nanoblas)
+
 add_executable (demo_autodiff demos/demo_autodiff.cpp)
 target_link_libraries (demo_autodiff PUBLIC nanoblas)
 
@@ -33,7 +36,7 @@ if(BUILD_TESTING)
     FetchContent_MakeAvailable(Catch2)
     list(APPEND CMAKE_MODULE_PATH "${catch2_SOURCE_DIR}/extras")
   endif()
-  add_executable(ode_tests tests/test_timestepper.cpp tests/test_autodiff.cpp)
+  add_executable(ode_tests tests/test_timestepper.cpp tests/test_autodiff.cpp tests/test_implicit_rk.cpp)
   target_link_libraries(ode_tests PRIVATE nanoblas Catch2::Catch2WithMain)
   include(Catch)
   catch_discover_tests(ode_tests)
