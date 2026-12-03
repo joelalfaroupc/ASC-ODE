@@ -8,4 +8,5 @@ The [Euler and ODE experiments](https://joelalfaroupc.github.io/ASC-ODE/exercise
 include plots and explanations of time-step accuracy, convergence, energy
 and RC circuit stability.
 
-The [Automatic differentation]([https://joelalfaroupc.github.io/ASC-ODE/autodiff-exercises-report/) includes both of the exercises from this part of the course.
+The [Automatic differentation]([https://joelalfaroupc.github.io/ASC-ODE/autodiff-exercises-report/) 
+includes both of the exercises from this part of the course.
