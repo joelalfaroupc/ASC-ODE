@@ -19,6 +19,9 @@ add_executable (demo_autodiff demos/demo_autodiff.cpp)
 target_link_libraries (demo_autodiff PUBLIC nanoblas)
 
 
+add_executable(rk_experiments demos/rk_experiments.cpp)
+target_link_libraries(rk_experiments PRIVATE nanoblas)
+
 add_executable(convergence demos/convergence.cpp)
 target_link_libraries(convergence PRIVATE nanoblas)
 add_executable(test_rc demos/test_rc.cpp)
