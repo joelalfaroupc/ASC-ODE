@@ -4,7 +4,7 @@ project(ASC_ode)
 set (CMAKE_CXX_STANDARD 20)
 
 
-include_directories(src nanoblas/src)
+include_directories(src nanoblas/src mechsystem)
 
 add_subdirectory (nanoblas)
 
@@ -28,6 +28,11 @@ target_link_libraries(convergence PRIVATE nanoblas)
 add_executable(test_rc demos/test_rc.cpp)
 target_link_libraries(test_rc PRIVATE nanoblas)
 
+add_executable(mechanical_experiments demos/mechanical_experiments.cpp)
+target_link_libraries(mechanical_experiments PRIVATE nanoblas)
+add_executable(adaptive_experiments demos/adaptive_experiments.cpp)
+target_link_libraries(adaptive_experiments PRIVATE nanoblas)
+
 include(CTest)
 if(BUILD_TESTING)
   find_package(Catch2 3 QUIET)
@@ -40,7 +45,7 @@ if(BUILD_TESTING)
     FetchContent_MakeAvailable(Catch2)
     list(APPEND CMAKE_MODULE_PATH "${catch2_SOURCE_DIR}/extras")
   endif()
-  add_executable(ode_tests tests/test_timestepper.cpp tests/test_autodiff.cpp tests/test_implicit_rk.cpp tests/test_runge_kutta.cpp)
+  add_executable(ode_tests tests/test_timestepper.cpp tests/test_autodiff.cpp tests/test_implicit_rk.cpp tests/test_runge_kutta.cpp tests/test_mechanical.cpp tests/test_adaptive.cpp)
   target_link_libraries(ode_tests PRIVATE nanoblas Catch2::Catch2WithMain)
   include(Catch)
   catch_discover_tests(ode_tests)
