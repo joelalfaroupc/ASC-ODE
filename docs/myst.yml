@@ -18,6 +18,8 @@ project:
     - file: exercises_euler.md
     - file: autodiff_exercises_report.md
     - file: runge_kutta_exercises_report.md
+    - file: adaptive_exercises_report.md
+    - file: mechanical_exercises_report.md
 
 site:
   template: book-theme
